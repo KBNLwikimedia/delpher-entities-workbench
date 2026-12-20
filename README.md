@@ -70,14 +70,14 @@ Onder het naamveld staat wat die naam gaat worden: het webadres, en de map op je
 <td width="50%" valign="top">
 <a href="https://raw.githubusercontent.com/KBNLwikimedia/delpher-entities-workbench/refs/heads/main/assets/media/04-galerij.png"><img src="assets/media/04-galerij.png" alt="De krantenartikelen naast elkaar"></a>
 <br><b>4 &middot; De krantenartikelen van een project</b><br>
-Links de kolom om mee te filteren. Op elk kaartje staan de scan van de krantenpagina, het stukje tekst waarin je zoekwoord voorkomt, en de namen die iemand in dat artikel heeft goedgekeurd. &lt;b&gt;De scans en de tekstfragmenten zijn hier bewust vervaagd vanwege het auteursrecht&lt;/b&gt; — deze vier artikelen zijn van 1993, 1993, 1984 en 1960. De titel, de krant en de datum zijn leesbaar gelaten, want daarmee vind je het artikel bij Delpher zelf terug.
+<strong>Vervaagd vanwege het auteursrecht:</strong> de scans en de tekstfragmenten op de kaartjes — deze vier artikelen zijn van 1993, 1993, 1984 en 1960. De titel, de krant en de datum zijn leesbaar gelaten, want daarmee vind je het artikel bij Delpher zelf terug. Links de kolom om mee te filteren. Op elk kaartje staan de scan van de krantenpagina, het stukje tekst waarin je zoekwoord voorkomt, en de namen die iemand in dat artikel heeft goedgekeurd.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://raw.githubusercontent.com/KBNLwikimedia/delpher-entities-workbench/refs/heads/main/assets/media/05-zoeksuggesties.png"><img src="assets/media/05-zoeksuggesties.png" alt="Het zoekvak biedt een goedgekeurde naam aan"></a>
 <br><b>5 &middot; Typen in het zoekvak</b><br>
-De bovenste regel zoekt gewoon op die letters. Daaronder wordt Anna Weber-van Bosse aangeboden als naam — gevonden op een schrijfwijze die in de kranten staat, met het merkje van Wikidata omdat vaststaat wie ze is, en goed voor 28 artikelen. &lt;b&gt;De scans en de tekstfragmenten op de kaartjes erachter zijn vervaagd vanwege het auteursrecht&lt;/b&gt;; de suggestielijst zelf, waar dit beeld over gaat, is onaangeroerd.
+<strong>Vervaagd vanwege het auteursrecht:</strong> de scans en de tekstfragmenten op de kaartjes erachter. De suggestielijst zelf, waar dit beeld over gaat, is onaangeroerd. De bovenste regel zoekt gewoon op die letters. Daaronder wordt Anna Weber-van Bosse aangeboden als naam — gevonden op een schrijfwijze die in de kranten staat, met het merkje van Wikidata omdat vaststaat wie ze is, en goed voor 28 artikelen.
 </td>
 <td width="50%" valign="top">
 <a href="https://raw.githubusercontent.com/KBNLwikimedia/delpher-entities-workbench/refs/heads/main/assets/media/06-filteren.png"><img src="assets/media/06-filteren.png" alt="De filterkolom met twee jaren en een soort bericht aangevinkt"></a>
@@ -89,31 +89,31 @@ Achter elk vinkje staat hoeveel artikelen er overblijven als je het aanzet. Hier
 <td width="50%" valign="top">
 <a href="https://raw.githubusercontent.com/KBNLwikimedia/delpher-entities-workbench/refs/heads/main/assets/media/07-groeperen.png"><img src="assets/media/07-groeperen.png" alt="De artikelen gegroepeerd per jaar"></a>
 <br><b>7 &middot; De uitkomst per jaar bij elkaar</b><br>
-Dezelfde zoekopdracht, maar nu op jaar gegroepeerd. Zo zie je wanneer er over je onderwerp geschreven werd, in plaats van alleen hoeveel. &lt;b&gt;De scan en het tekstfragment zijn vervaagd vanwege het auteursrecht&lt;/b&gt; — dit artikel komt uit NRC Handelsblad van 1988.
+<strong>Vervaagd vanwege het auteursrecht:</strong> de scan en het tekstfragment van dit artikel uit NRC Handelsblad van 1988. Dezelfde zoekopdracht, maar nu op jaar gegroepeerd. Zo zie je wanneer er over je onderwerp geschreven werd, in plaats van alleen hoeveel.
 </td>
 <td width="50%" valign="top">
 <a href="https://raw.githubusercontent.com/KBNLwikimedia/delpher-entities-workbench/refs/heads/main/assets/media/08-lezer.png"><img src="assets/media/08-lezer.png" alt="Het leesscherm: scan, tekst en de gevonden namen"></a>
 <br><b>8 &middot; Een artikel lezen</b><br>
-Linksboven de scan van de krantenpagina, daaronder de tekst met om elke naam een lijntje in de kleur van zijn soort, en rechts alle namen op soort gegroepeerd. Per naam zie je hoe zeker de herkenning is, welke schrijfwijzen dit artikel gebruikt, en het Wikidata-nummer als dat is goedgekeurd. &lt;b&gt;De scan en de artikeltekst zijn vervaagd vanwege het auteursrecht&lt;/b&gt; — dit is een krant uit 1993. De omkaderde namen zijn met opzet scherp gebleven: dat zijn de herkende entiteiten waar deze workbench om draait, en een naam is een feit en geen beschermde tekst.
+<strong>Vervaagd vanwege het auteursrecht:</strong> de scan en de artikeltekst van deze krant uit 1993. De omkaderde namen zijn met opzet scherp gebleven — dat zijn de herkende entiteiten waar deze workbench om draait, en een naam is een feit en geen beschermde tekst. Linksboven de scan van de krantenpagina, daaronder de tekst met om elke naam een lijntje in de kleur van zijn soort, en rechts alle namen op soort gegroepeerd.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://raw.githubusercontent.com/KBNLwikimedia/delpher-entities-workbench/refs/heads/main/assets/media/09-lichtbak.png"><img src="assets/media/09-lichtbak.png" alt="De scan op ware grootte over het leesscherm heen"></a>
 <br><b>9 &middot; De scan op ware grootte</b><br>
-Klik op de scan en hij komt schermvullend over de rest heen, om te verslepen. De gekleurde markeringen zijn de zoekwoorden waarmee dit artikel bij Delpher gevonden is, elk in de kleur van zijn eigen zoekopdracht. &lt;b&gt;De scan is hier vervaagd vanwege het auteursrecht&lt;/b&gt;, en van de hele reeks was dit het beeld waar dat het hardst nodig was: in het origineel stond het volledige artikel uit 1993 leesbaar op ware grootte. Wil je het lezen, dan doe je dat bij Delpher zelf.
+<strong>Vervaagd vanwege het auteursrecht:</strong> van de hele reeks was dit het beeld waar dat het hardst nodig was, want in het origineel stond het volledige artikel uit 1993 leesbaar op ware grootte. Wil je het lezen, dan doe je dat bij Delpher zelf. Klik op de scan en hij komt schermvullend over de rest heen, om te verslepen. De gekleurde markeringen zijn de zoekwoorden waarmee dit artikel bij Delpher gevonden is, elk in de kleur van zijn eigen zoekopdracht.
 </td>
 <td width="50%" valign="top">
 <a href="https://raw.githubusercontent.com/KBNLwikimedia/delpher-entities-workbench/refs/heads/main/assets/media/10-bevestigen.png"><img src="assets/media/10-bevestigen.png" alt="Het venster dat om bevestiging vraagt"></a>
 <br><b>10 &middot; Het ene venster waar elke wijziging langs gaat</b><br>
-Het zegt wat het gaat vastleggen en ook wat het met opzet niet doet. De laatste regel voor de knoppen is elke keer dezelfde keuze: alleen dit artikel, of alle artikelen — met erbij hoe vaak de naam voorkomt, zodat die tweede keuze een getal is en geen gok. &lt;b&gt;De scan en de artikeltekst erachter zijn vervaagd vanwege het auteursrecht&lt;/b&gt;; het venster zelf, waar dit beeld over gaat, is scherp gebleven.
+<strong>Vervaagd vanwege het auteursrecht:</strong> de scan en de artikeltekst erachter. Het venster zelf, waar dit beeld over gaat, is scherp gebleven. Het zegt wat het gaat vastleggen en ook wat het met opzet niet doet. De laatste regel voor de knoppen is elke keer dezelfde keuze: alleen dit artikel, of alle artikelen — met erbij hoe vaak de naam voorkomt, zodat die tweede keuze een getal is en geen gok.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://raw.githubusercontent.com/KBNLwikimedia/delpher-entities-workbench/refs/heads/main/assets/media/11-correcties-artikel.png"><img src="assets/media/11-correcties-artikel.png" alt="De beslissingen die op dit artikel van invloed zijn"></a>
 <br><b>11 &middot; Wat er al besloten is over dit artikel</b><br>
-Naast de tekst zie je welke eerdere beslissingen op dit artikel doorwerken, met een legenda van de zeven soorten die je kunt nemen. Elke regel is met een klik weer in te trekken. &lt;b&gt;De scan en de artikeltekst zijn vervaagd vanwege het auteursrecht&lt;/b&gt;; de omkaderde namen zijn scherp gelaten, want daar gaat het paneel ernaast over.
+<strong>Vervaagd vanwege het auteursrecht:</strong> de scan en de artikeltekst. De omkaderde namen zijn scherp gelaten, want daar gaat het paneel ernaast over. Naast de tekst zie je welke eerdere beslissingen op dit artikel doorwerken, met een legenda van de zeven soorten die je kunt nemen. Elke regel is met een klik weer in te trekken.
 </td>
 <td width="50%" valign="top">
 <a href="https://raw.githubusercontent.com/KBNLwikimedia/delpher-entities-workbench/refs/heads/main/assets/media/12-entiteiten.png"><img src="assets/media/12-entiteiten.png" alt="Alle namen van het project in een lijst"></a>
@@ -177,26 +177,25 @@ De artikelteksten, de scans en de automatisch uitgelezen tekst komen van Delpher
 
 Op een deel van de krantenartikelen in deze workbench rust nog auteursrecht: de oudste zijn van rond 1900 en die zijn allang vrij, maar er zitten ook artikelen bij uit 1960, 1984, 1988 en 1993. [De gebruiksvoorwaarden van Delpher](https://www.delpher.nl/over-delpher/gebruiksvoorwaarden) stellen daar twee grenzen aan. Hieronder staat per grens wat dit project doet, met de aantallen erbij zodat het na te rekenen is.
 
-**Er wordt niets herpubliceerd.** Beschermd materiaal mag je downloaden voor eigen studie en onderzoek, maar niet verder verspreiden. Daarom staat er in dit repo **geen enkel auteursrechtelijk beschermd bestand**: geen krantenteksten, geen scans, geen PDF's, geen ALTO en geen OCR-bestanden. Wat er staat zijn 29 bestanden — de README, de beelden eronder, een stylesheet, een script en de licentie. De opgehaalde artikelen blijven lokaal op de machine van de maker staan en zijn uitgesloten van versiebeheer.
+1. **Er wordt niets herpubliceerd.** Beschermd materiaal mag je downloaden voor eigen studie en onderzoek, maar niet verder verspreiden. Daarom staat er in dit repo **geen enkel auteursrechtelijk beschermd bestand**: geen krantenteksten, geen scans, geen PDF's, geen ALTO en geen OCR-bestanden. Wat er staat zijn 29 bestanden — de README, de beelden eronder, een stylesheet, een script en de licentie. De opgehaalde artikelen blijven lokaal op de machine van de maker staan en zijn uitgesloten van versiebeheer.
 
-**De schermafbeeldingen zijn bewust vervaagd** op elke plek waar beschermd krantenmateriaal zichtbaar was — de scan-uitsneden en de uitgelezen tekst. Leesbaar gebleven is wat geen beschermde tekst is: de herkende namen, en de titel en herkomstregel waarmee je het artikel bij Delpher terugvindt.
+2. **De schermafbeeldingen met beelden en teksten waarop mogelijk nog auteursrecht rust, zijn bewust vervaagd** om aan de Auteurswet te voldoen. Leesbaar blijft wat geen beschermde tekst is: de herkende namen, en de titel en herkomstregel waarmee je het artikel bij Delpher terugvindt.
 
-**Het is geen bulk.** De voorwaarden verbieden het downloaden van grote aantallen mogelijk beschermde objecten, en verwijzen voor bulkgebruik naar [Data in Delpher](https://www.delpher.nl/over-delpher/data-in-delpher). Dit project bevat **97 artikelen** over één onderwerp, met de hand gekozen rond één historische vraag. Dat is kleinschalig en die bepaling is hier dus niet aan de orde.
+3. **Het is geen bulk.** De voorwaarden verbieden het downloaden van grote aantallen mogelijk beschermde objecten, en verwijzen voor bulkgebruik naar [Data in Delpher](https://www.delpher.nl/over-delpher/data-in-delpher). Dit project bevat **97 artikelen** over één onderwerp, met de hand gekozen rond één historische vraag. Dat is kleinschalig en die bepaling is hier dus niet aan de orde.
 
-**Er wordt alleen gelinkt.** Delpher staat toe dat je naar een object verwijst, en dat is de vorm die deze workbench kiest: elk artikel draagt een resolver-URL naar de KB, zodat wie het artikel wil lezen dat bij de bron doet. De onderliggende OCR, scans en PDF's worden nergens gepubliceerd — daar wordt uitsluitend met een adres naar verwezen.
+4. **Er wordt alleen gelinkt.** Delpher staat toe dat je naar een object verwijst, en dat is de vorm die deze workbench kiest: elk artikel draagt een resolver-URL naar de KB, zodat wie het artikel wil lezen dat bij de bron doet. De onderliggende OCR, scans en PDF's worden nergens gepubliceerd — daar wordt uitsluitend met een adres naar verwezen.
 
-**De toegang is rechtmatig verkregen.** Delpher is een open systeem: vrij te raadplegen, zonder account. Er is geen betaalmuur omzeild en niets afgeschermd waar omheen gewerkt is. Dat is van belang, want beide uitzonderingen hieronder stellen rechtmatige toegang als voorwaarde.
+5. **De toegang is rechtmatig verkregen.** Delpher is een open systeem: vrij te raadplegen, zonder account. Er is geen betaalmuur omzeild en niets afgeschermd waar omheen gewerkt is. Dat is van belang, want beide uitzonderingen hieronder stellen rechtmatige toegang als voorwaarde.
 
-**Text- en datamining.** Wat de app doet — automatisch namen uit de tekst halen en aan [Wikidata](https://www.wikidata.org) koppelen — is naar de letter wat de Auteurswet text- en datamining noemt: *"een geautomatiseerde analysetechniek die gericht is op de ontleding van tekst en gegevens in digitale vorm om informatie te genereren zoals, maar niet uitsluitend, patronen, trends en onderlinge verbanden"* ([artikel 25a, derde lid Aw](https://wetten.overheid.nl/BWBR0001886#HoofdstukI_Paragraaf6_Artikel25a)). De wet kent daar twee uitzonderingen voor, en dit project steunt op allebei.
+6. **Text- en datamining.** Wat de app doet — automatisch namen uit de tekst halen en aan [Wikidata](https://www.wikidata.org) koppelen — is naar de letter wat de Auteurswet text- en datamining noemt: *"een geautomatiseerde analysetechniek die gericht is op de ontleding van tekst en gegevens in digitale vorm om informatie te genereren zoals, maar niet uitsluitend, patronen, trends en onderlinge verbanden"* ([artikel 25a, derde lid Aw](https://wetten.overheid.nl/BWBR0001886#HoofdstukI_Paragraaf6_Artikel25a)). De wet kent daar twee uitzonderingen voor, en dit project steunt op allebei.
 
-**[Artikel 15n Aw](https://wetten.overheid.nl/BWBR0001886#HoofdstukI_Paragraaf6_Artikel15n)** stelt dat de reproductie *door onderzoeksorganisaties en cultureel erfgoedinstellingen* om met het oog op wetenschappelijk onderzoek tekst- en datamining te verrichten op werk waartoe zij rechtmatige toegang hebben, geen inbreuk is — en dat van die bepaling niet bij overeenkomst kan worden afgeweken. **De KB is zo'n instelling, en dat staat in de wet.** De [Wet op het hoger onderwijs en wetenschappelijk onderzoek](https://wetten.overheid.nl/BWBR0005682) noemt in [artikel 1.2](https://wetten.overheid.nl/BWBR0005682#Hoofdstuk1_Titeldeel1_Artikel1.2) uitdrukkelijk *"de Koninklijke Bibliotheek te 's-Gravenhage"* als instelling waarop die wet betrekking heeft, en [artikel 1.5](https://wetten.overheid.nl/BWBR0005682#Hoofdstuk1_Titeldeel1_Artikel1.5), onder het kopje *Instellingen voor wetenschappelijk onderzoek*, geeft haar als taak om werkzaam te zijn *"zowel ten behoeve van het hoger onderwijs en het wetenschappelijk onderzoek als ten behoeve van het openbaar bestuur"*. De KB is daarmee onderdeel van het Nederlandse stelsel van hoger onderwijs en wetenschappelijk onderzoek, én een voor het publiek toegankelijke bibliotheek en dus een cultureelerfgoedinstelling in de zin van [artikel 25a, vierde lid Aw](https://wetten.overheid.nl/BWBR0001886#HoofdstukI_Paragraaf6_Artikel25a).
+   - **a. [Artikel 15n Aw](https://wetten.overheid.nl/BWBR0001886#HoofdstukI_Paragraaf6_Artikel15n)** stelt dat tekst- en datamining voor wetenschappelijk onderzoek, door onderzoeksorganisaties en cultureelerfgoedinstellingen met rechtmatige toegang, geen inbreuk is — en daarvan kan niet bij overeenkomst worden afgeweken. De KB valt daaronder: de [Wet op het hoger onderwijs en wetenschappelijk onderzoek](https://wetten.overheid.nl/BWBR0005682) noemt haar in [artikel 1.2](https://wetten.overheid.nl/BWBR0005682#Hoofdstuk1_Titeldeel1_Artikel1.2) en [artikel 1.5](https://wetten.overheid.nl/BWBR0005682#Hoofdstuk1_Titeldeel1_Artikel1.5) als instelling voor wetenschappelijk onderzoek, en als openbare bibliotheek is zij ook cultureelerfgoedinstelling.
 
-Deze workbench is in die context gebouwd: onderzoeksgereedschap om uit te zoeken hoe namen in gedigitaliseerde kranten aan Linked Open Data te koppelen zijn. De reproductie die daarvoor nodig is blijft lokaal en wordt niet online gezet; de opgehaalde artikelen zijn onderzoeksobjecten en geen publicatie. Wat er wél gepubliceerd wordt zijn de **uitkomsten** — de entiteiten en hun koppelingen, op Wikidata.
+     Deze workbench is in die context gebouwd. De reproductie die ervoor nodig is blijft lokaal en wordt niet online gezet; gepubliceerd worden alleen de **uitkomsten** — de entiteiten en hun koppelingen, op Wikidata.
 
-**[Artikel 15o Aw](https://wetten.overheid.nl/BWBR0001886#HoofdstukI_Paragraaf6_Artikel15o)** geldt daarnaast voor iedereen, los van wie je bent: een reproductie voor text- en datamining is geen inbreuk, mits je rechtmatige toegang hebt en de rechthebbende het auteursrecht niet uitdrukkelijk en op passende wijze heeft voorbehouden. Ook wie de redenering onder 15n niet zou volgen, komt hier uit.
+   - **b. [Artikel 15o Aw](https://wetten.overheid.nl/BWBR0001886#HoofdstukI_Paragraaf6_Artikel15o)** geldt daarnaast voor iedereen, los van wie je bent: een reproductie voor text- en datamining is geen inbreuk, mits je rechtmatige toegang hebt en de rechthebbende het auteursrecht niet uitdrukkelijk en op passende wijze heeft voorbehouden. Ook wie de redenering onder 15n niet zou volgen, komt hier uit.
 
 **Dit is geen juridisch advies.** Het is een uitleg van wat deze workbench doet en waarom de maker meent dat dat binnen de kaders blijft, geschreven door iemand die geen jurist is. Meent iemand dat er toch materiaal in staat dat er niet hoort, dan is [een issue](https://github.com/KBNLwikimedia/delpher-entities-workbench/issues) de snelste weg en wordt het weggehaald.
-
 
 ## Disclaimer
 
@@ -221,7 +220,7 @@ De code valt onder de voorwaarden in [LICENSE](LICENSE). Die licentie dekt **nie
 
 Deze workbench is gebouwd door [Olaf Janssen](https://www.kb.nl/over-ons/experts/olaf-janssen), Wikimedia-coördinator bij de KB, nationale bibliotheek van Nederland, voor zijn Wikimedia-werk daar.
 
-**Het is een onderzoeksprototype en geen publicatie**, en het blijft daarmee binnen de kaders van de Auteurswet — zie [Auteursrecht: wat hier wel en niet gebeurt](#auteursrecht-wat-hier-wel-en-niet-gebeurt). Wat eruit komt zijn namen en koppelingen, geen heruitgave van de kranten.
+**Het is een onderzoeksprototype en geen publicatie**, en het blijft daarmee binnen de kaders van de Auteurswet — zie [Auteursrecht: wat hier wel en niet gebeurt](#auteursrecht-wat-hier-wel-en-niet-gebeurt). Wat eruit komt zijn namen en Wikidata-koppelingen, geen heruitgave van de kranten.
 
 Dat het binnen die context gemaakt is, maakt het nog geen dienst of product van de KB — zie de [disclaimer](#disclaimer) hierboven voor wat dat wel en niet betekent.
 

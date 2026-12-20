@@ -46,7 +46,9 @@ Het begint met een zoekopdracht bij Delpher. Van elk artikel dat daaruit komt ha
 ## Zo ziet het eruit
 
 <!-- GALERIJ:START -- gegenereerd, zie scripts/build_readme_gallery.py -->
-De zeventien schermen, in de volgorde waarin je ze tegenkomt. Klik op een afbeelding om hem groot te bekijken. In een aantal van deze schermen zijn delen vervaagd: dat zijn beelden en teksten uit krantenartikelen waarop mogelijk nog auteursrecht rust, bewust onleesbaar gemaakt — zie <a href="#auteursrecht-wat-hier-wel-en-niet-gebeurt">Auteursrecht</a>.
+De zeventien schermen, in de volgorde waarin je ze tegenkomt. Klik op een afbeelding om hem groot te bekijken.
+
+<em>In een aantal van deze schermen zijn delen vervaagd: dat zijn beelden en teksten uit krantenartikelen waarop mogelijk nog auteursrecht rust, bewust onleesbaar gemaakt — zie <a href="#auteursrecht-wat-hier-wel-en-niet-gebeurt">Auteursrecht</a>.</em>
 
 <table>
 <tr>

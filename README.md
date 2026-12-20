@@ -149,7 +149,7 @@ Hetzelfde verhaal maar dan chronologisch: wat er gebeurd is, wanneer, en door wi
 <td width="50%" valign="top">
 <a href="https://raw.githubusercontent.com/KBNLwikimedia/delpher-entities-workbench/refs/heads/main/assets/media/17-voettekst.png"><img src="assets/media/17-voettekst.png" alt="De voettekst met de vrijwaring"></a>
 <br><b>17 &middot; En onderaan elke pagina de vrijwaring</b><br>
-Deze workbench is geen product van Delpher of van de KB, hoe vaak hun beeldmerken hier ook staan. Wat er dan wél is en wat je er niet aan mag ontlenen staat in de voettekst, op elke pagina, ook op de twee die verder helemaal geen app zijn.
+Deze workbench is geen officiële dienst en geen ondersteund product van Delpher of van de KB, al komt het krantenmateriaal daarvandaan. Wat er dan wél is en wat je er niet aan mag ontlenen staat in de voettekst, op elke pagina, ook op de twee die verder helemaal geen app zijn.
 </td>
 </tr>
 </table>

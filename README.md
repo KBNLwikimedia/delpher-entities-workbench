@@ -195,7 +195,7 @@ Op een deel van de krantenartikelen in deze workbench rust nog auteursrecht. De 
 
 ## Disclaimer
 
-Deze workbench is puur onderzoeksgereedschap, ontwikkeld voor het Wikimedia-werk van de maker binnen de KB, nationale bibliotheek van Nederland. **Desondanks is het geen officiële dienst en geen ondersteund product van de KB, van Delpher of van Netwerk Digitaal Erfgoed.** Die organisaties hebben zich er niet over uitgesproken, de KB staat er als organisatie niet voor in en levert er geen ondersteuning op, en wat je hier aan namen, koppelingen en aantallen ziet is geen standpunt van een van hen. **Het beeldmerk van de KB stond hier eerder wel en is in december 2026 weggehaald**, want een logo doet meer dan een naam: het suggereert een officiële status die dit gereedschap niet heeft.
+Deze workbench is puur onderzoeksgereedschap, ontwikkeld voor het Wikimedia-werk van de maker binnen de KB, nationale bibliotheek van Nederland. **Desondanks is het geen officiële dienst en geen ondersteund product van de KB, van Delpher of van Netwerk Digitaal Erfgoed.**
 
 Het is een experiment:
 

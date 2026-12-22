@@ -67,7 +67,7 @@ Een tegel per onderwerp, met het eigen logo erachter en hoeveel krantenartikelen
 <td width="50%" valign="top">
 <a href="https://raw.githubusercontent.com/KBNLwikimedia/delpher-entities-workbench/refs/heads/main/assets/media/03-nieuw-project.png"><img src="assets/media/03-nieuw-project.png" alt="Het formulier voor een nieuw project"></a>
 <br><b>3 &middot; Een nieuw project beginnen</b><br>
-Onder het naamveld staat wat die naam gaat worden: het webadres, en de map op je schijf. Bij het logo zie je alvast de lettercode die je krijgt als je er geen kiest — hier <code>ZUI</code>. Rechts staan de vier stappen die je daarna doorloopt.
+Onder het naamveld staat wat die naam gaat worden: het webadres, en de map op je schijf. Daaronder zet je in gewone taal waar het project over gaat. Rechts staat per veld wat het doet, en daaronder de vier stappen die je daarna doorloopt. Verder naar beneden volgt het logo, met alvast de lettercode die je krijgt als je er geen kiest.
 </td>
 <td width="50%" valign="top">
 <a href="https://raw.githubusercontent.com/KBNLwikimedia/delpher-entities-workbench/refs/heads/main/assets/media/04-galerij.png"><img src="assets/media/04-galerij.png" alt="De krantenartikelen naast elkaar"></a>
@@ -229,4 +229,4 @@ Dat het binnen die context gemaakt is, maakt het nog geen dienst of product van 
 ---
 
 <!-- LAATST-GEWIJZIGD -->
-<sub>Laatst bijgewerkt: 2026-12-21.</sub>
+<sub>Laatst bijgewerkt: 2026-12-22.</sub>
